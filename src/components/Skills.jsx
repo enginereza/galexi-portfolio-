@@ -9,7 +9,7 @@ import colorSharp from "../assets/img/color-sharp.png";
 export const Skills = () => {
   const [emblaRef, emblaApi] = useEmblaCarousel({
     loop: true,
-    direction: "ltr",
+    // direction: "ltr",
   });
 
   const scrollPrev = useCallback(
@@ -55,13 +55,8 @@ export const Skills = () => {
                     { img: meter4, title: "REST API" },
                   ].map((item, i) => (
                     <div
-                      key={i}
                       className="item embla__slide"
-                      style={{
-                        flex: "0 0 33.33%",
-                        padding: "0 15px",
-                        textAlign: "center",
-                      }}
+                      style={{ textAlign: "center" }}
                     >
                       <img
                         src={item.img}

@@ -54,7 +54,7 @@ export const Contact = () => {
     <section className="contact" id="connect">
       <Container>
         <Row className="align-items-center">
-          <Col size={12} md={6}>
+          <Col xs={12} md={6}>
             <div ref={ref1}>
               <img
                 className={inView1 ? "animate__animated animate__zoomIn" : ""}
@@ -63,7 +63,7 @@ export const Contact = () => {
               />
             </div>
           </Col>
-          <Col size={12} md={6}>
+          <Col xs={12} md={6}>
             <div
               ref={ref2}
               className={inView2 ? "animate__animated animate__fadeIn" : ""}
@@ -71,7 +71,7 @@ export const Contact = () => {
               <h2>تماس با من</h2>{" "}
               <form onSubmit={handleSubmit}>
                 <Row>
-                  <Col size={12} sm={6} className="px-1">
+                  <Col xs={12} sm={6} className="px-1">
                     <input
                       type="text"
                       value={formDetails.firstName}
@@ -81,7 +81,7 @@ export const Contact = () => {
                       }
                     />
                   </Col>
-                  <Col size={12} sm={6} className="px-1">
+                  <Col xs={12} sm={6} className="px-1">
                     <input
                       type="text"
                       value={formDetails.lastName}
@@ -89,7 +89,7 @@ export const Contact = () => {
                       onChange={(e) => onFormUpdate("lastName", e.target.value)}
                     />
                   </Col>
-                  <Col size={12} sm={6} className="px-1">
+                  <Col xs={12} sm={6} className="px-1">
                     <input
                       type="email"
                       value={formDetails.email}
@@ -97,7 +97,7 @@ export const Contact = () => {
                       onChange={(e) => onFormUpdate("email", e.target.value)}
                     />
                   </Col>
-                  <Col size={12} sm={6} className="px-1">
+                  <Col xs={12} sm={6} className="px-1">
                     <input
                       type="tel"
                       value={formDetails.phone}
@@ -105,7 +105,7 @@ export const Contact = () => {
                       onChange={(e) => onFormUpdate("phone", e.target.value)}
                     />
                   </Col>
-                  <Col size={12} className="px-1">
+                  <Col xs={12} className="px-1">
                     <textarea
                       rows="6"
                       value={formDetails.message}

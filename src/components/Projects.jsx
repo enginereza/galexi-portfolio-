@@ -47,7 +47,7 @@ export const Projects = () => {
     <section className="project" id="projects">
       <Container>
         <Row>
-          <Col size={12}>
+          <Col xs={12}>
             <div
               ref={ref}
               className={inView ? "animate__animated animate__fadeIn" : ""}
